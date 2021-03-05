@@ -1,0 +1,1 @@
+See the docs for more details: https://pkg.go.dev/github.com/cadmean-ru/amphion
